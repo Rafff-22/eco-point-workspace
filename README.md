@@ -93,5 +93,5 @@ Backend Eco-Point dibangun dengan menerapkan prinsip **SOLID** dan konsep **Obje
 
 ## 👤 Author & Credit
 
-- **Project Lead / Developer:** Muhammad Josan Rafilla
+- **Project Lead / Developer:** Rafi Khairan
 - **Project:** Eco-Point Digital Waste Bank System (Version 1.0 MVP)
