@@ -1,0 +1,25 @@
+# System & IDE
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+
+# Backend Java (Spring Boot / Gradle / Maven)
+backend/.gradle/
+backend/build/
+backend/bin/
+backend/out/
+
+# Frontend Web (React / Vite / Node)
+frontend-web/node_modules/
+frontend-web/dist/
+frontend-web/build/
+
+# Frontend Mobile (Flutter)
+frontend-mobile/.dart_tool/
+frontend-mobile/.pub/
+frontend-mobile/build/
+frontend-mobile/.flutter-plugins
+frontend-mobile/.flutter-plugins-dependencies
